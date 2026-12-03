@@ -1,4 +1,4 @@
-FROM php:8.4-apache@sha256:95c1a1dfaaffef4bcfee563838c50620457a3c00196c4bf5ddb66934d707fea2
+FROM php:8.6-apache@sha256:17e914da4f48db2a395f3a9e69206cd311b2d8dfdebc802477a31a69a246ecff
 
 # Same UID/GID as the host user so the mounted storage stays writable from the host.
 ARG APP_UID=1000
